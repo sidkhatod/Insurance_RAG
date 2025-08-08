@@ -1,0 +1,20 @@
+# Web API
+fastapi==0.115.5
+uvicorn==0.30.6
+pydantic==2.9.2
+
+# RAG core
+sentence-transformers==5.1.0
+faiss-cpu==1.11.0.post1
+pypdf==5.9.0
+requests==2.32.4
+numpy==1.26.4
+
+# Explicit pins used by sentence-transformers (keeps builds stable on Render)
+transformers==4.55.0
+tokenizers==0.21.4
+huggingface-hub==0.34.3
+safetensors==0.6.1
+
+# Torch CPU (no CUDA on Render free tier)
+torch==2.3.1
