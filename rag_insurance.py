@@ -28,7 +28,7 @@ def llm_answer(context: str, question: str) -> str:
     user = (
         f"Policy context (verbatim excerpts):\n{context}\n\n"
         f"Question: {question}\n\n"
-        'Required format: "Coverage: <Yes/No/Partial>. <concise rationale>. <citations like [PAGE X]>"'
+        'Required format: "<Yes/No/Partial>. <concise rationale>. <citations like [PAGE X]>"'
     )
 
     payload = {
